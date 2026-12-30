@@ -1,0 +1,10 @@
+*.jpg
+*.jpeg
+*.png
+*.mp3
+*.wav
+*.m4a
+*.mp4
+*.srt
+__pycache__/
+.ipynb_checkpoints/
